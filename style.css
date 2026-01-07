@@ -1,0 +1,37 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    height: 100vh;
+    
+}
+.counter-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 250px auto;
+    justify-content: space-between; /* for + and - */
+    width: 450px;
+    background-color: blue;
+    border-radius: 20px;
+    padding: 20px 30px;
+    box-shadow: 0px 0px 50px yellow;
+
+}
+.btn{
+    font-size: 100px;
+    background: none; /* to remove the background what is default have */
+    border: none;
+    color: white;
+    font-weight: bold;
+    
+}
+.ctr-data{
+    font-size: 100px;
+    font-weight: bold;
+}
